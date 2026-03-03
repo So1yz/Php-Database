@@ -15,7 +15,7 @@ function nls($aantal_regels){
 }
 
 function printMijnNaam(){
-   echo "Mijn naam is: Esad";
+   echo "Mijn naam is: yusuf";
    nl();
 }
 
@@ -100,5 +100,6 @@ function printCrudTabel($result){
         echo "</tr>";
     }
     echo "</table>";
+
 
 }
